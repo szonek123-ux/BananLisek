@@ -1,6 +1,6 @@
 {
-  "status": "Working",
-  "message": "Lmao",
+  "status": "active",
+  "message": "",
   "valid_keys": {
     "BLFN-FREE": {"duration": 480}
   }
